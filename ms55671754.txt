@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "nik-gab.github.io",
+  "Id": "efa410a1-faac-4998-8e9f-c0144c43499f"
+}
